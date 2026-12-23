@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.png binary
+*.jpg binary
+# 검수 도장(hooks/review-gate.mjs)이 지키는 위험 파일: 전부, 아래 문서만 뺀다
+* trevi-review
+/README.md -trevi-review
+/COMPONENTS.md -trevi-review
+/LICENSE -trevi-review
+/THIRD_PARTY.md -trevi-review
+/licenses/** -trevi-review

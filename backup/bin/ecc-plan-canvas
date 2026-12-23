@@ -1,0 +1,2 @@
+#!/bin/sh
+exec node "$HOME/.claude/ecc/scripts/plan-canvas.js" "$@"
